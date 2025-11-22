@@ -1,0 +1,34 @@
+name: disaster_sos
+description: AI-Powered Disaster Response & SOS Communication System
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  dio: ^5.6.0
+  geolocator: ^12.0.0
+  permission_handler: ^11.3.1
+  record: ^6.1.2
+  path_provider: ^2.1.2
+  nearby_connections: ^4.3.0
+  socket_io_client: ^2.0.3+1
+  image_picker: ^1.1.2
+  camera: ^0.11.0+1
+  flutter_tts: ^4.0.2
+  speech_to_text: ^7.0.0
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
